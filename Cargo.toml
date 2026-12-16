@@ -1,0 +1,14 @@
+[package]
+name = "dawnbundle"
+version = "0.1.0"
+edition = "2024"
+description = "DawnBundle generator and parser for 7z-based resource updates"
+license = "GPL-3.0-only"
+
+[dependencies]
+anyhow = "1"
+crc32fast = "1"
+flate2 = "1"
+hex = "0.4"
+sha2 = "0.11"
+walkdir = "2"
